@@ -1,12 +1,87 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|c:\\users\\jdrizzzzz\\desktop\\payroll project\\dept form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|solutionrelative:dept form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|c:\\users\\jdrizzzzz\\desktop\\payroll project\\dept form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|solutionrelative:dept form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|c:\\users\\jdrizzzzz\\desktop\\payroll project\\employee form info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|solutionrelative:employee form info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|c:\\users\\jdrizzzzz\\desktop\\payroll project\\dept form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E71AE16-439B-4B02-9DDF-97B4540F6632}|Payroll.csproj|solutionrelative:dept form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dept Form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Dept Form.cs",
+              "RelativeDocumentMoniker": "Dept Form.cs",
+              "ToolTip": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Dept Form.cs [Design]",
+              "RelativeToolTip": "Dept Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:55:50.596Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dept Form.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Dept Form.Designer.cs",
+              "RelativeDocumentMoniker": "Dept Form.Designer.cs",
+              "ToolTip": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Dept Form.Designer.cs",
+              "RelativeToolTip": "Dept Form.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:55:35.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee Form Info.cs",
+              "DocumentMoniker": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Employee Form Info.cs",
+              "RelativeDocumentMoniker": "Employee Form Info.cs",
+              "ToolTip": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Employee Form Info.cs",
+              "RelativeToolTip": "Employee Form Info.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAF0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:54:03.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dept Form.cs",
+              "DocumentMoniker": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Dept Form.cs",
+              "RelativeDocumentMoniker": "Dept Form.cs",
+              "ToolTip": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Dept Form.cs",
+              "RelativeToolTip": "Dept Form.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA2wCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:50:30.461Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

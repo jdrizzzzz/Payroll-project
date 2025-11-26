@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+project.assets.json
+project.nuget.cache
+*.nuget.g.props
+*.nuget.g.targets
+
+# Other IDE junk
+*.cache
+*.log
+
+# Runtime / temp files
+*.db
+*.sqlite
+*.pdb
+*.dll
+*.exe
+*.config

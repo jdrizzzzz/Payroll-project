@@ -23,7 +23,7 @@ namespace Payroll
 
         private void addPosButton_Click(object sender, EventArgs e)
         {
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
@@ -46,7 +46,7 @@ namespace Payroll
 
         private void searchPosButton_Click(object sender, EventArgs e)
         {
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
@@ -111,7 +111,7 @@ namespace Payroll
                 return;
             }
 
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
@@ -155,7 +155,7 @@ namespace Payroll
                 return;
             }
 
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {

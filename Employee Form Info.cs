@@ -29,7 +29,7 @@ namespace Payroll
         private void addEmpButton_Click(object sender, EventArgs e)
         {
             //Connect to employee database
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
             SqlConnection connection = new SqlConnection(connectionString);
             connection.Open();
 
@@ -54,7 +54,7 @@ namespace Payroll
 
         private void searchEmpButton_Click(object sender, EventArgs e)
         {
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
@@ -91,7 +91,7 @@ namespace Payroll
 
         private void updateEmpButton_Click(object sender, EventArgs e)
         {
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
@@ -121,7 +121,7 @@ namespace Payroll
 
         private void deleteEmpButton_Click(object sender, EventArgs e)
         {
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {

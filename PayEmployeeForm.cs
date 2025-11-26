@@ -59,7 +59,7 @@ namespace Payroll
 
             // Pull % rates
             double prv = 0, fed = 0, qpip = 0, ei = 0, qpp = 0, unionD = 0;
-            string cs = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string cs = "YOUR_CONNECTION_STRING_HERE";
 
             using (var conn = new SqlConnection(cs))
             {
@@ -137,7 +137,7 @@ namespace Payroll
 
         private void SearchEmpButton_Click(object sender, EventArgs e)
         {
-            string connectionString = "Data Source=JDRIZ;Initial Catalog=employee;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;Application Intent=ReadWrite;Multi Subnet Failover=False";
+            string connectionString = "YOUR_CONNECTION_STRING_HERE";
 
             string idInput = PempIDBox.Text.Trim();
             string fNameInput = PempFNameBox.Text.Trim();
