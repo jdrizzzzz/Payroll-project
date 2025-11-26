@@ -1,8 +1,0 @@
-100	Total_Income = number_whr*h_rate	H_rate
-200	Provincial tax (Prv_Tax): 9% of Total_income	9
-201	Federal tax (Fed_Tax): 7% of Total_income	7
-202	Que. parental insurance. plan : 0.55% of Total_income 	.55
-203	Employment insurance (E_ins): 1.4% of Total_income 	1.4
-204	Quebec pension plan) Qpp : 4.5% of Total_income. 	4.5
-205	Union dues (Union_d): 1.65% of Total_income.	1.65
-101	Net_Amount = Total_Income - Deductions	H_rate
