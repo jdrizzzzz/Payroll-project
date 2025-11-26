@@ -1,4 +1,4 @@
-﻿namespace Lab4Payroll
+﻿namespace Payroll
 {
     partial class Employee_Form_Info
     {

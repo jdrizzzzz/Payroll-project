@@ -10,7 +10,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Lab4Payroll
+namespace Payroll
 {
     public partial class Employee_Form_Info : Form
     {

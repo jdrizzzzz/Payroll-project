@@ -1579,11 +1579,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\JDrizzzzz\\Desktop\\sent assignments\\Lab5SystemDev\\Lab5Payroll\\Payroll.csproj",
+      "projectUniqueName": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Payroll.csproj",
       "projectName": "Payroll",
-      "projectPath": "C:\\Users\\JDrizzzzz\\Desktop\\sent assignments\\Lab5SystemDev\\Lab5Payroll\\Payroll.csproj",
+      "projectPath": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\Payroll.csproj",
       "packagesPath": "C:\\Users\\JDrizzzzz\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\JDrizzzzz\\Desktop\\sent assignments\\Lab5SystemDev\\Lab5Payroll\\obj\\",
+      "outputPath": "C:\\Users\\JDrizzzzz\\Desktop\\Payroll Project\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

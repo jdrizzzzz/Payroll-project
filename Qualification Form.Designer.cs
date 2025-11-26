@@ -1,4 +1,4 @@
-﻿namespace Lab4Payroll
+﻿namespace Payroll
 {
     partial class Qualification_Form
     {

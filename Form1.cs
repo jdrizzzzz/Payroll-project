@@ -1,4 +1,4 @@
-namespace Lab4Payroll
+namespace Payroll
 {
     public partial class Form1 : Form
     {

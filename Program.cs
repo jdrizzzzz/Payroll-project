@@ -1,4 +1,6 @@
-namespace Lab4Payroll
+using Payroll;
+
+namespace Payroll
 {
     internal static class Program
     {
